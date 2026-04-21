@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="JT4GxVdCkGxjckNvXzS7">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Student_id" vertex="1">
+          <mxGeometry height="70" width="100" x="90" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Student_name" vertex="1">
+          <mxGeometry height="70" width="100" x="250" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;STUDENTS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-4" edge="1" parent="1" source="lJuiT4j1iYWa1WkMSC_L-3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="lJuiT4j1iYWa1WkMSC_L-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="250" as="sourcePoint" />
+            <mxPoint x="300" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-5" edge="1" parent="1" source="lJuiT4j1iYWa1WkMSC_L-3" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="260" as="sourcePoint" />
+            <mxPoint x="140" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="address_id" vertex="1">
+          <mxGeometry height="70" width="100" x="610" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Street_number" vertex="1">
+          <mxGeometry height="70" width="100" x="770" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;ADDRESS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="690" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-9" edge="1" parent="1" source="lJuiT4j1iYWa1WkMSC_L-8" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="lJuiT4j1iYWa1WkMSC_L-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="250" as="sourcePoint" />
+            <mxPoint x="820" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-10" edge="1" parent="1" source="lJuiT4j1iYWa1WkMSC_L-8" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="590" y="260" as="sourcePoint" />
+            <mxPoint x="660" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Ward" vertex="1">
+          <mxGeometry height="70" width="100" x="880" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-13" edge="1" parent="1" source="lJuiT4j1iYWa1WkMSC_L-8" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="lJuiT4j1iYWa1WkMSC_L-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="860" y="290" as="sourcePoint" />
+            <mxPoint x="930" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="District" vertex="1">
+          <mxGeometry height="70" width="100" x="930" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-15" edge="1" parent="1" source="lJuiT4j1iYWa1WkMSC_L-8" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.633;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;" target="lJuiT4j1iYWa1WkMSC_L-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="910" y="380" as="sourcePoint" />
+            <mxPoint x="980" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-17" edge="1" parent="1" source="lJuiT4j1iYWa1WkMSC_L-8" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="860" y="470" as="sourcePoint" />
+            <mxPoint x="930" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="City" vertex="1">
+          <mxGeometry height="70" width="100" x="930" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="lJuiT4j1iYWa1WkMSC_L-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;BẢNG SO SÁNH&lt;/b&gt;&lt;br&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Tiêu chí&lt;/th&gt;&lt;th&gt;Cách 1 (Thuộc tính)&lt;/th&gt;&lt;th&gt;Cách 2 (Thực thể)&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Dễ vẽ&lt;/td&gt;&lt;td&gt;✅ Rất dễ&lt;/td&gt;&lt;td&gt;❌ Phức tạp hơn&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Dễ hiểu&lt;/td&gt;&lt;td&gt;✅&lt;/td&gt;&lt;td&gt;⚠️ Trung bình&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tìm kiếm theo Quận&lt;/td&gt;&lt;td&gt;⚠️ Khó (không tối ưu)&lt;/td&gt;&lt;td&gt;✅ Rất tốt&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Mở rộng hệ thống&lt;/td&gt;&lt;td&gt;❌ Kém&lt;/td&gt;&lt;td&gt;✅ Tốt&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Tái sử dụng dữ liệu&lt;/td&gt;&lt;td&gt;❌ Không&lt;/td&gt;&lt;td&gt;✅ Có&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="210" width="610" x="290" y="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
